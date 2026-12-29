@@ -24,10 +24,10 @@ The platform map this module grounds against:
 | 3 — Local | local capture | beta |
 | (SDK) | [`wave-av/sdk`](https://github.com/wave-av/sdk) | beta |
 | (MCP) | [`wave-av/mcp-server`](https://github.com/wave-av/mcp-server) | beta |
-| (Foundation) | [`wave-av/wave-foundation`](https://github.com/wave-av/wave-foundation) | ga |
+| (Foundation) | shared rules (internal) | ga |
 
 This list is generated from
-[`wave-foundation/frameworks/platform-registry/state.json`](https://github.com/wave-av/wave-foundation/blob/master/frameworks/platform-registry/state.json),
+`state.json` in WAVE's internal platform registry,
 the single source of truth for what's real. If something isn't here, it isn't
 shippable by this module.
 

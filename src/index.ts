@@ -5,7 +5,7 @@
 // yet, so there is nothing legitimate to wire up. Adding fake actions is the
 // exact failure mode the platform-registry rebuild is correcting.
 //
-// On init() we fetch `state.json` from wave-foundation@v1 and surface the
+// On init() we fetch the platform registry's `state.json` (v1) and surface the
 // current platform state to the user via a status message + log line. Once
 // `wave-desktop` lands its control surface, v0.2 will wire real actions here.
 

@@ -1,6 +1,6 @@
 // Fetch and validate the platform-registry state.json.
 //
-// The Companion module pins to `wave-foundation@v1` (the moving major tag) so
+// The Companion module pins to the registry's `v1` (the moving major tag) so
 // it picks up registry updates without a module release. Failure modes are
 // **soft** — if the registry can't be reached, the module continues in
 // scaffold mode rather than crashing the Companion process.
