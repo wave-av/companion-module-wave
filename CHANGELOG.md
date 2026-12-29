@@ -39,7 +39,7 @@ All notable changes to this project are documented here. The format is based on
   Control", "Replay Engine", "Ghost Producer" and the 12 fake actions. Those
   products do not exist; the previous README predated the platform build-out.
 - Module is now **registry-grounded** — on `init()` it fetches
-  `wave-foundation/frameworks/platform-registry/state.json` and surfaces the
+  the platform registry's `state.json` and surfaces the
   current platform topology.
 
 ### Added
